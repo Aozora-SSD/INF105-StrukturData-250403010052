@@ -2,4 +2,18 @@
 
 1.Pohon ini bukan Full karena node C hanya memiliki satu anak, bukan Complete karena posisi anak kiri C kosong sementara anak kanannya (F) terisi, bukan Perfect karena tidak Full, 
 
-2.
+2.Penghitungan ukuran dan penghapusan direktori wajib memakai Post-Order
+(LRN) karena folder induk bergantung pada isinya, sehingga anak harus
+diproses lebih dulu.
+
+Ukuran total: ukuran sebuah folder adalah jumlah ukuran seluruh
+isinya. Pada Post-Order, ukuran anak sudah diketahui saat induk
+diproses. Pada Pre-Order, induk dikunjungi lebih dulu sebelum ukuran
+anaknya diketahui, sehingga hasilnya belum bisa dihitung.
+Penghapusan: folder yang masih berisi file atau subfolder tidak
+dapat dihapus. Post-Order menghapus isi lebih dulu baru induknya,
+sedangkan Pre-Order menghapus induk lebih dulu sehingga isinya gagal
+dihapus atau menjadi data yatim (orphan).
+
+Contoh: ukuran Dokumen (3000 KB) baru bisa dihitung setelah Skripsi.pdf
+(2400 KB) dan Laporan.docx (600 KB) selesai diproses.
