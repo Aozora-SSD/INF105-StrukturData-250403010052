@@ -17,3 +17,9 @@ dihapus atau menjadi data yatim (orphan).
 
 Contoh: ukuran Dokumen (3000 KB) baru bisa dihitung setelah Skripsi.pdf
 (2400 KB) dan Laporan.docx (600 KB) selesai diproses.
+
+3.Tidak, pohon tidak selalu bisa direkonstruksi secara unik hanya dari
+Pre-Order dan Post-Order.karena jika sebuah simpul hanya punya satu anak, kedua urutan itu
+tidak menunjukkan apakah anak tersebut berada di kiri atau di kanan.
+Pada In-Order, posisi itu terlihat karena anak kiri dicatat sebelum
+induk dan anak kanan dicatat sesudah induk.
