@@ -28,10 +28,10 @@ tinggi 0.
     if node is None:
       return 0
     return 1 + self.count_nodes(node.left) + self.count_nodes(node.right)
-def count_leaves(self, node):
-  """Menghitung jumlah simpul daun (leaf node tanpa anak)."""
-  if node is None:
-    return 0
-  if node.left is None and node.right is None:
-    return 1
-  return self.count_leaves(node.left) + self.count_leaves(node.right)
+  def count_leaves(self, node):
+    """Menghitung jumlah simpul daun (leaf node tanpa anak)."""
+    if node is None:
+      return 0
+    if node.left is None and node.right is None:
+      return 1
+    return self.count_leaves(node.left) + self.count_leaves(node.right)
