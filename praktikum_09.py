@@ -35,3 +35,15 @@ tinggi 0.
     if node.left is None and node.right is None:
       return 1
     return self.count_leaves(node.left) + self.count_leaves(node.right)
+
+if __name__ == "__main__":
+    tree = BinaryTree("A")
+    tree.root.left = TreeNode("B")
+    tree.root.right = TreeNode("C")
+    tree.root.left.left = TreeNode("D")
+    tree.root.left.right = TreeNode("E")
+    tree.root.right.right = TreeNode("F")
+
+    print("Tinggi pohon     :", tree.get_height(tree.root))
+    print("Jumlah simpul    :", tree.count_nodes(tree.root))
+    print("Jumlah simpul daun:", tree.count_leaves(tree.root))
