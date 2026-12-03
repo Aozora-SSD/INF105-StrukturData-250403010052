@@ -1,4 +1,6 @@
 # INF105-StrukturData-250403010052
+# Nama = Ari Dwi Syahputra 
+# NIM = 250403010052
 
 1.Pohon ini bukan Full karena node C hanya memiliki satu anak, bukan Complete karena posisi anak kiri C kosong sementara anak kanannya (F) terisi, bukan Perfect karena tidak Full, 
 
@@ -35,5 +37,5 @@ induk dan anak kanan dicatat sesudah induk.
 ![Hasil Tugas 3](png/nomer-3.png)
 
 ## Hasil Unittest
-    
+
 ![Hasil Unittest](png/unittest.png)
