@@ -23,3 +23,17 @@ Pre-Order dan Post-Order.karena jika sebuah simpul hanya punya satu anak, kedua 
 tidak menunjukkan apakah anak tersebut berada di kiri atau di kanan.
 Pada In-Order, posisi itu terlihat karena anak kiri dicatat sebelum
 induk dan anak kanan dicatat sesudah induk.
+## Hasil Eksekusi Program
+
+### Tugas 1
+![Hasil Tugas 1](png/nomer-1.png)
+
+### Tugas 2
+![Hasil Tugas 2](png/nomer-2.png)
+
+### Tugas 3
+![Hasil Tugas 3](png/nomer-3.png)
+
+## Hasil Unittest
+    
+![Hasil Unittest](png/unittest.png)
